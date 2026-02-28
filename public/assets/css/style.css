@@ -1,0 +1,474 @@
+/* ===== Thème global jaune / noir mat ===== */
+
+body {
+    background: radial-gradient(circle at top, #2b2b2b 0, #000000 55%, #111111 100%);
+    color: #f5f5f5;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.neu-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== Navbar style "badass" ===== */
+
+.neu-navbar {
+    background: #111111;
+    border-radius: 18px;
+    margin: 18px auto;
+    max-width: 1180px;
+    border: 1px solid #2a2a2a;
+    box-shadow:
+        0 18px 40px rgba(0, 0, 0, 0.9),
+        0 0 0 1px rgba(255, 215, 0, 0.05);
+}
+
+.navbar-brand {
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    color: #ffd700 !important;
+}
+
+.navbar .nav-link {
+    color: #f5f5f5 !important;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    position: relative;
+    white-space: nowrap;
+    padding: 0.5rem 0.75rem !important;
+}
+
+.navbar .nav-link:not(.dropdown-toggle)::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #ffd700, #ffb300);
+    transition: width 0.2s ease-out;
+}
+
+.navbar .nav-link:not(.dropdown-toggle):hover::after,
+.navbar .nav-link:not(.dropdown-toggle):focus::after {
+    width: 100%;
+}
+
+.navbar .nav-link:hover {
+    color: #ffd700 !important;
+}
+
+.navbar .nav-link.dropdown-toggle::after {
+    display: inline-block;
+    margin-left: 0.5em;
+    vertical-align: 0.255em;
+    content: "";
+    border-top: 0.3em solid #ffd700;
+    border-right: 0.3em solid transparent;
+    border-bottom: 0;
+    border-left: 0.3em solid transparent;
+}
+
+.navbar .nav-item.dropdown {
+    position: relative;
+}
+
+.navbar .dropdown-menu {
+    background: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.8);
+    margin-top: 0.5rem;
+    z-index: 1050;
+    position: absolute;
+    min-width: 10rem;
+    padding: 0.5rem 0;
+}
+
+.navbar .dropdown-item {
+    color: #f5f5f5;
+    padding: 0.6rem 1.2rem;
+    transition: all 0.2s;
+}
+
+.navbar .dropdown-item:hover {
+    background: rgba(255, 215, 0, 0.1);
+    color: #ffd700;
+}
+
+.navbar .dropdown-item:focus {
+    background: rgba(255, 215, 0, 0.15);
+    color: #ffd700;
+}
+
+@media (max-width: 991px) {
+    .navbar-nav {
+        padding-top: 1rem;
+    }
+    
+    .navbar .nav-link {
+        padding: 0.75rem 0;
+        font-size: 0.85rem;
+    }
+    
+    .navbar .dropdown-menu {
+        margin-left: 1rem;
+        margin-top: 0.25rem;
+    }
+}
+
+.navbar-toggler {
+    border-color: #ffd700;
+}
+
+.navbar-toggler-icon {
+    background-image: none;
+}
+
+.navbar-toggler-icon::before {
+    content: "☰";
+    color: #ffd700;
+    font-size: 1.3rem;
+}
+
+/* ===== Carte principale du formulaire ===== */
+
+.neu-card {
+    background: #121212;
+    border-radius: 24px;
+    padding: 2.3rem 2.4rem;
+    border: 1px solid #242424;
+    box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.9),
+        0 0 0 1px rgba(0, 0, 0, 0.7);
+    position: relative;
+    overflow: hidden;
+}
+
+.neu-card::before {
+    content: "";
+    position: absolute;
+    inset: -40%;
+    background: radial-gradient(circle at top left, rgba(255, 215, 0, 0.12), transparent 55%);
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.neu-card h2 {
+    color: #ffd700;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.neu-card p {
+    color: #b0b0b0;
+    font-size: 0.95rem;
+}
+
+/* ===== Inputs / Selects ===== */
+
+.neu-input,
+.form-select.neu-input {
+    border-radius: 14px;
+    border: 1px solid #2f2f2f;
+    background: #181818;
+    color: #f5f5f5;
+    padding: 0.55rem 0.9rem;
+    box-shadow:
+        inset 0 0 0 1px rgba(0, 0, 0, 0.8),
+        0 0 0 1px rgba(255, 255, 255, 0.02);
+}
+
+.neu-input::placeholder {
+    color: #777777;
+}
+
+.neu-input:focus,
+.form-select.neu-input:focus {
+    outline: none;
+    border-color: #ffd700;
+    box-shadow:
+        0 0 0 1px #ffd700,
+        0 0 0 4px rgba(255, 215, 0, 0.15);
+}
+
+label.form-label {
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #cccccc;
+}
+
+.currency-label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    background: #1c1c1c;
+    border: 1px solid #2f2f2f;
+    color: #ffd700;
+}
+
+/* ===== Bouton principal ===== */
+
+.neu-btn-primary {
+    border-radius: 999px;
+    border: 0;
+    padding: 0.8rem 2.8rem;
+    background: linear-gradient(135deg, #ffd700, #ffb300);
+    color: #111111;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-size: 0.8rem;
+    box-shadow:
+        0 12px 26px rgba(0, 0, 0, 0.9),
+        0 0 0 1px rgba(0, 0, 0, 1);
+    transition:
+        transform 0.1s ease-out,
+        box-shadow 0.1s ease-out,
+        filter 0.1s ease-out;
+}
+
+.neu-btn-primary:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.05);
+    box-shadow:
+        0 16px 32px rgba(0, 0, 0, 0.95),
+        0 0 0 1px rgba(255, 215, 0, 0.4);
+}
+
+.neu-btn-primary:active {
+    transform: translateY(1px) scale(0.99);
+    box-shadow:
+        inset 0 4px 10px rgba(0, 0, 0, 0.7),
+        0 0 0 1px rgba(0, 0, 0, 1);
+}
+
+/* ===== Texte footer ===== */
+
+.footer-text {
+    font-size: 0.8rem;
+    color: #777777;
+}
+
+/* Global styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+header {
+    background: #333;
+    color: #fff;
+    padding: 10px 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+header .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+}
+
+header .menu {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+header .menu a {
+    color: #fff;
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+header .menu a:hover {
+    background: #555;
+}
+
+/* Main */
+main {
+    margin-top: 70px; /* To account for fixed header */
+    padding: 20px 0;
+}
+
+/* Product list */
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: box-shadow 0.3s;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.product-card h2,
+.product-card h3 {
+    margin: 10px 0;
+}
+
+.product-card p {
+    color: #555;
+    font-weight: bold;
+}
+
+.product-card:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Product detail */
+.product-detail {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.product-detail img {
+    max-width: 300px;
+    border-radius: 8px;
+}
+
+.product-detail .info {
+    max-width: 600px;
+}
+
+/* Related products */
+.related-products h2 {
+    margin-bottom: 20px;
+    font-size: 1.5em;
+}
+
+.related-products .product-list {
+    display: flex;
+    gap: 20px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #333;
+    color: #fff;
+    padding: 10px 0;
+}
+
+/* Table styles */
+.table-dark {
+    background-color: transparent;
+    color: #f5f5f5;
+}
+
+.table-dark td,
+.table-dark th {
+    border-color: #2a2a2a;
+}
+
+.table-dark tbody tr:hover {
+    background-color: #1a1a1a !important;
+}
+
+.badge.bg-success {
+    background-color: rgba(40, 167, 69, 0.3) !important;
+    color: #4ade80 !important;
+    border: 1px solid rgba(40, 167, 69, 0.5);
+}
+
+.badge.bg-danger {
+    background-color: rgba(220, 53, 69, 0.3) !important;
+    color: #ff6b6b !important;
+    border: 1px solid rgba(220, 53, 69, 0.5);
+}
+
+.badge.bg-warning {
+    background-color: rgba(255, 193, 7, 0.3) !important;
+    color: #ffd700 !important;
+    border: 1px solid rgba(255, 193, 7, 0.5);
+}
+
+/* Modal styles */
+.modal-content {
+    background: #121212;
+    border: 1px solid #242424;
+}
+
+.modal-header {
+    border-bottom: 1px solid #242424;
+}
+
+.modal-footer {
+    border-top: 1px solid #242424;
+}
+
+.btn-close-white {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+/* Styles pour les select dans les paramètres */
+.form-select.neu-input {
+    background: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    color: #f5f5f5;
+    padding: 0.75rem 1rem;
+    border-radius: 12px;
+    transition: all 0.3s;
+}
+
+.form-select.neu-input:focus {
+    background: #1a1a1a;
+    border-color: #ffd700;
+    color: #f5f5f5;
+    box-shadow: 0 0 0 0.2rem rgba(255, 215, 0, 0.15);
+    outline: none;
+}
+
+.form-select.neu-input option {
+    background: #1a1a1a;
+    color: #f5f5f5;
+    padding: 0.5rem;
+}
+
+/* Amélioration responsive pour les paramètres */
+@media (max-width: 768px) {
+    .neu-card {
+        padding: 1.5rem;
+    }
+    
+    .neu-card h3 {
+        font-size: 1.1rem;
+    }
+}

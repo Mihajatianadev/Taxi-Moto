@@ -1,0 +1,64 @@
+
+
+- Crée TaxiMoto  (DATABASE) (MIHAJA):
+  - Tables : Conducteurs, Motos, Parametres, Affectation, Courses_pending, Courses_done,
+    Historique_Pourcentage_Salaire, Historique_Pourcentage_Entretien
+- Insérer 
+  - Conducteurs 
+  - Motos 
+  - Prix de l’essence 
+
+
+
+ Creer CourseController : MIHAJA
+  - Methode showForm() : récupérer la liste des conducteurs et des motos 
+  - Methode createCourse() : lire les données du formulaire, valider simplement,
+
+-routes dans app/config/routes.php : JOSHUA
+  - Route GET / : afficher directement le formulaire de création de course via CourseController
+  - Route GET /course/nouvelle : afficher le formulaire
+  - Route POST /course/nouvelle : traiter l’enregistrement de la course
+
+  
+- Formulaire de course (views/formulaire.php) : MIHAJA
+  - Formulaire complet : conducteur (select), moto (select), date, heure début,
+    heure fin, distance (km), prix (Ariary), lieux de départ et d’arrivée.
+
+
+- Header / Navbar (views/header.php) : JOSHUA
+  - Utiliser Bootstrap 
+  - logo (TM), et les liens : Accueil, Nouvelle course,
+    Ajouter conducteur, Ajouter moto, Voir le bilan, Contact
+
+- Footer (views/footer.php) : MIHAJA
+  - Afficher un petit texte de copyright.
+
+  redirections MIHAJA
+  - Utilisation de Flight::redirect() avec construction d'URL complète
+  - Correction du problème de double-slash dans les URLs
+  - Affichage de tous les statuts (Validée, Refusée, En attente)
+  - Boutons d'action 
+
+ \Bilan financier 
+  - Nombre total de courses
+  - Nombre de courses par date (filtre)
+  - Recette totale (somme des prix_course)
+  - Depenses essence (calcul base sur distance, consommation, prix_essence)
+  - Depenses entretien (pourcentage de la moto)
+  - Depenses salaire (pourcentage du conducteur)
+  - Depenses totales et bénéfices
+
+   Bilan par conducteur (views/bilan_conducteur.php)
+  - Bilan individuel pour chaque conducteur
+  - statistiques
+
+Page Paramètres
+  - Modification du prix de l'essence
+  - Modification des pourcentages d'entretien 
+  - Modification de la consommation p
+  
+
+
+
+
+

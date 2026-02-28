@@ -1,0 +1,14 @@
+RewriteEngine On
+# RewriteBase est commenté pour permettre la détection automatique
+# Si vous avez des problèmes de routing, décommentez et adaptez le chemin :
+# RewriteBase /votre_chemin/public/
+
+# Laisser passer les fichiers et dossiers existants (CSS, images, etc.)
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Tout le reste est redirigé vers index.php pour que Flight gère les routes
+RewriteRule ^ index.php [QSA,L]
+
+
